@@ -4,41 +4,49 @@ const projects = [
   {
     title: "listless",
     description:
-      "A simple place to keep track of bugs, ideas, and tasks.",
-    tags: ["JS", "SQLite", "Node.js"],
+      "A private workspace for tracking bugs, ideas, and tasks across projects.",
+    tags: ["React", "MongoDB", "Node.js"],
     accent: "lime",
     link: "https://listless.stuartnode.dev/",
   },
   {
     title: "KeyRush",
     description:
-      "A Typing-performance game built around speed, accuracy, and friendly competition.",
-    tags: ["JS", "SQLite", "Node.js"],
+      "A typing game with solo practice, leaderboards, and private races with friends.",
+    tags: ["React", "SQLite", "Node.js"],
     accent: "orange",
     link: "https://keyrush.stuartnode.dev/",
   },
   {
     title: "GraveStone",
     description:
-      "A Paper plugin that lets players recover their inventory from persistent graves after death.",
-    tags: ["Minecraft", "PaperMc", "Java"],
+      "A Paper plugin that leaves a persistent, lootable corpse where a player dies so they can recover their items.",
+    tags: ["Minecraft", "Paper", "Java"],
     accent: "blue",
     link: "https://github.com/StuartNode/GraveStones",
   },
   {
     title: "FairyCraft",
     description:
-      "A collection of decorative blocks, plushies, flags, items, and collectibles for Minecraft.",
-    tags: ["Minecraft", "Neoforge", "Java"],
+      "A Minecraft mods for the FairyCraft server, adding custom blocks, items, and server features.",
+    tags: ["Minecraft", "NeoForge", "Java"],
     accent: "pink",
     link: "https://x.com/fairycraftsmp",
   },
   {
     title: "SpellCheck",
     description:
-      "A lightweight Fabric mod that helps catch spelling mistakes in Minecraft chat.",
+      "A Fabric mod that highlights spelling mistakes in chat and checks before you send a message.",
     tags: ["Minecraft", "Fabric", "Java"],
     accent: "red",
+    link: "/",
+  },
+  {
+    title: "Node Harness",
+    description:
+      "A local Mac app for working with agents across projects, with chat, file access, and change review.",
+    tags: ["React", "Tauri", "Pi"],
+    accent: "yellow",
     link: "/",
   },
 ];
